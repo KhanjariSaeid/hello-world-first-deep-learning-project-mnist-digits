@@ -17,4 +17,4 @@ My first deep learning project using TensorFlow and Keras.
 - Scikit-learn
 
 ## Results
-The model achieves around 97-98% accuracy on the MNIST test dataset.
+The model achieves around 98-99% accuracy on the MNIST test dataset.
